@@ -310,12 +310,6 @@ a {
     color: var(--color-warning-text);
 }
 
-.banner--shortfall {
-    border: 2px solid var(--color-accent);
-    background: var(--color-warning-bg);
-    color: var(--color-warning-text);
-}
-
 .banner__action {
     flex: none;
     color: var(--color-accent);
@@ -663,76 +657,7 @@ a {
 }
 
 /* Cobrir estouro */
-.cover__alert {
-    padding: 12px 14px;
-    border: 2px solid var(--color-accent);
-    border-radius: 12px;
-    background: var(--color-warning-bg);
-    color: var(--color-warning-text);
-}
-
-.cover__summary {
-    font-size: 14px;
-}
-
-.cover__shortfall {
-    font-size: 22px;
-    font-weight: 800;
-}
-
-.cover-picker {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.cover-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 10px 12px;
-    border-radius: 12px;
-    background: var(--color-card);
-}
-
 /* Sem saldo ou ainda não liberada: continua na lista, em tom apagado e com o motivo escrito */
-.cover-row--off {
-    background: var(--color-track);
-}
-
-.cover-row__text {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    min-width: 0;
-}
-
-.cover-row__label {
-    font-weight: 700;
-}
-
-.cover-row__hint {
-    color: var(--color-text-muted);
-    font-size: 13px;
-}
-
-.cover-row__amount {
-    flex: none;
-    width: 124px;
-}
-
-.cover__total {
-    margin-top: 12px;
-    text-align: center;
-    font-weight: 700;
-}
-
-.cover__expense {
-    margin-bottom: 8px;
-    font-size: 15px;
-}
-
 /* Nova entrada e distribuição */
 .income-remaining {
     position: sticky;
@@ -1808,4 +1733,16 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+/* Compra em andamento (tela de Cartões) */
+.ongoing__parcel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.ongoing__saved {
+    margin: 12px 0 0;
+    font-weight: 600;
 }

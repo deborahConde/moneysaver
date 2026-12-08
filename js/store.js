@@ -39,6 +39,10 @@ export async function setItem(key, value) {
     await runTransaction('readwrite', store => store.put(value, key));
 }
 
+export async function removeItem(key) {
+    await runTransaction('readwrite', store => store.delete(key));
+}
+
 export async function requestPersistence() {
     if (!navigator.storage || typeof navigator.storage.persist !== 'function') return false;
     return await navigator.storage.persist();
