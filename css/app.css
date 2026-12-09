@@ -1747,36 +1747,56 @@ a {
     font-weight: 600;
 }
 
-/* Quanto já foi colocado na caixinha no mês */
-.alloc {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 8px;
+/* A caixinha no mês: plano e dinheiro */
+.tile__label,
+.tile__money {
     font-size: 12px;
-}
-
-.alloc__done {
     color: var(--color-text-muted);
 }
 
-.alloc__missing {
+.tile__separate {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--color-warning-text);
+}
+
+.plan {
+    margin-bottom: 12px;
+}
+
+.plan__line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 0;
+}
+
+.plan__line--muted {
+    color: var(--color-text-muted);
+    font-size: 14px;
+}
+
+.plan__line--main {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.plan__line--sep {
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 2px solid var(--color-track);
+}
+
+.plan__over {
+    color: var(--color-accent);
+}
+
+.plan__separate {
     color: var(--color-warning-text);
     font-weight: 700;
 }
 
-.alloc__full {
-    font-weight: 700;
-}
-
-.box-alloc {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: center;
-    gap: 0 8px;
-    margin: 0 0 12px;
-}
-
-.box-alloc .alloc {
-    font-size: 14px;
+/* Três botões: o de gasto ocupa a linha inteira. */
+.box-actions [data-test="add-expense"] {
+    grid-column: 1 / -1;
 }
