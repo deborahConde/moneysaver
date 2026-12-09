@@ -1746,3 +1746,37 @@ a {
     margin: 12px 0 0;
     font-weight: 600;
 }
+
+/* Quanto já foi colocado na caixinha no mês */
+.alloc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 8px;
+    font-size: 12px;
+}
+
+.alloc__done {
+    color: var(--color-text-muted);
+}
+
+.alloc__missing {
+    color: var(--color-warning-text);
+    font-weight: 700;
+}
+
+.alloc__full {
+    font-weight: 700;
+}
+
+.box-alloc {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0 8px;
+    margin: 0 0 12px;
+}
+
+.box-alloc .alloc {
+    font-size: 14px;
+}
