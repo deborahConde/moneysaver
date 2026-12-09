@@ -1748,7 +1748,6 @@ a {
 }
 
 /* A caixinha no mês: plano e dinheiro */
-.tile__label,
 .tile__money {
     font-size: 12px;
     color: var(--color-text-muted);
