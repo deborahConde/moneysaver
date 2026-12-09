@@ -1795,8 +1795,3 @@ a {
     color: var(--color-warning-text);
     font-weight: 700;
 }
-
-/* Três botões: o de gasto ocupa a linha inteira. */
-.box-actions [data-test="add-expense"] {
-    grid-column: 1 / -1;
-}
